@@ -38,5 +38,6 @@ class Entry{
         }
         this.#transactionDate = newTransactionDate;
     }
-
 }
+
+export default Entry;
