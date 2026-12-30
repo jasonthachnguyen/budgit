@@ -25,3 +25,5 @@ class Expense extends Entry{
         this.#paid = newPaidValue;
     }
 }
+
+export default Expense;

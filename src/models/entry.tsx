@@ -4,6 +4,7 @@ class Entry{
     #itemName: string;
     #transactionAmount: number;
     #transactionDate: Date;
+    #id: string = crypto.randomUUID();
 
     constructor(itemName: string, transactionAmount: number, transactionDate: Date){
         this.#itemName = itemName;
@@ -37,6 +38,10 @@ class Entry{
             throw new Error("The transaction date cannot take place in the future");
         }
         this.#transactionDate = newTransactionDate;
+    }
+    
+    get id(){
+        return this.#id;
     }
 }
 

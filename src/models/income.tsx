@@ -25,3 +25,5 @@ class Income extends Entry{
         this.#saved = newSaved;
     }
 }
+
+export default Income;
